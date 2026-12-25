@@ -60,6 +60,7 @@ My technical path has unfolded across three stages, plus one side interest:
 Long-form notes on post-training math, systems engineering, and building from scratch live on **[absllk.com/blog](https://absllk.com/blog/)**:
 
 <!-- BLOG-POSTS:START -->
+- `2026-12-25` · [The Advent, The Absence](https://absllk.com/blog/christmas)
 - `2026-11-25` · [当计算后训练损失时，我们到底在算什么？](https://absllk.com/blog/what-post-training-loss-measures) — *从一条曲线重看后训练*
 - `2026-10-09` · [当我不甘心只得到答案](https://absllk.com/blog/when-the-answer-is-not-enough) — *离开 vibe coding 和高级库之后，我获得了什么*
 <!-- BLOG-POSTS:END -->
